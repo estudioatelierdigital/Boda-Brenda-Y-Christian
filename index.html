@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Invitación digital de boda de Brenda Meza Guevara y Christian Ali Poot May.">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <title>Boda | Brenda & Christian</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="premium-demo">
+
+    <div class="premium-loader" id="premiumLoader" aria-label="Cargando invitación premium">
+        <div class="loader-ring"></div>
+        <div class="loader-monogram">
+            B <span>&</span> C
+        </div>
+        <p>Preparando la invitación</p>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="ambient-orbs" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="floating-particles" id="floatingParticles" aria-hidden="true"></div>
+
+    <audio id="bgMusic" loop preload="metadata">
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="invitation-container">
+
+        <section class="paper-block hero-block fade-in">
+            <img src="papel-abajo.png" class="paper-img" alt="">
+            <div class="ornament ornament-top"></div>
+            <div class="paper-content hero-content">
+                <div class="monogram" aria-label="Iniciales de Brenda y Christian">
+                    <span>B</span>
+                    <em>&</em>
+                    <span>C</span>
+                </div>
+                <p class="quote">
+                    “Juntos hemos recorrido muchos caminos; ahora estamos listos para comenzar el más importante.”
+                </p>
+                <p class="quote-reference">
+                    Together, we begin forever
+                </p>
+                <p class="event-label">
+                    Invitación de boda / Wedding invitation
+                </p>
+                <h1 class="couple-names">
+                    <span>Brenda</span>
+                    <em>&</em>
+                    <span>Christian</span>
+                </h1>
+                <p class="full-names">
+                    Brenda Meza Guevara
+                    <br>
+                    &
+                    <br>
+                    Christian Ali Poot May
+                </p>
+                <div class="client-note-card">
+                    <p>
+                        Con mucha alegría queremos compartir este día tan especial con ustedes.
+                        <span class="bilingual-line">With great joy, we would love to share this special day with you.</span>
+                    </p>
+                </div>
+                <div class="date-section">
+                    <span class="month">OCTUBRE</span>
+                    <div class="date-circle">10</div>
+                    <span class="day">SÁBADO</span>
+                    <span class="year">2026</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="photo-section photo-section-main photo-1" data-photo-label="Foto principal de Brenda y Christian">
+            <img src="foto1.jpg" class="photo-hero" alt="Brenda y Christian" loading="eager">
+            <div class="photo-placeholder">
+                <span>Brenda & Christian</span>
+                <small>Foto principal</small>
+            </div>
+        </section>
+
+        <section class="paper-block details-block fade-in">
+            <img src="papel-doble.png" class="paper-img" alt="">
+            <div class="paper-content">
+                <p class="section-kicker">Falta cada vez menos / Almost there</p>
+                <h2 class="section-title">Cuenta Regresiva</h2>
+                <div class="countdown-wrapper" aria-label="Cuenta regresiva para la boda">
+                    <div class="count-box">
+                        <span id="days">00</span>
+                        <p>Días</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="hours">00</span>
+                        <p>Horas</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="minutes">00</span>
+                        <p>Minutos</p>
+                    </div>
+                    <div class="count-box">
+                        <span id="seconds">00</span>
+                        <p>Segundos</p>
+                    </div>
+                </div>
+
+                <article class="event-card">
+                    <div class="event-icon">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h2 class="section-title event-title">Recepción / Reception</h2>
+                    <h3 class="place-name">MORA VENUE</h3>
+                    <p class="place-address">
+                        Carr. a Punta Sam Km. 3.5, 77520 Cancún, Q.R.
+                    </p>
+                    <div class="event-time">5:00 PM</div>
+                    <a href="https://maps.app.goo.gl/YNqw11W8TB6bGvxv9" class="primary-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ver ubicación / View location
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section class="photo-section photo-2" data-photo-label="Foto secundaria de Brenda y Christian">
+            <img src="foto2.jpg" alt="Brenda y Christian" loading="lazy">
+            <div class="photo-placeholder">
+                <span>Brenda & Christian</span>
+                <small>Segunda foto</small>
+            </div>
+        </section>
+
+        <section class="paper-block timeline-block fade-in" id="timelineSection">
+            <img src="papel-doble.png" class="paper-img" alt="">
+            <div class="paper-content">
+                <p class="section-kicker">Celebremos juntos / Let’s celebrate</p>
+                <h2 class="section-title">Itinerario</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">5:00 PM</span>
+                            <h3>Llegada / Arrival</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-ring"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">5:30 PM</span>
+                            <h3>Ceremonia / Ceremony</h3>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-champagne-glasses"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">7:00 PM</span>
+                            <h3>Protocolo y brindis / Toast</h3>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-utensils"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">7:00 PM</span>
+                            <h3>Cena / Dinner</h3>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-music"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">8:00 PM</span>
+                            <h3>Vals y baile / First dance & party</h3>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-moon"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-hour">12:30 AM</span>
+                            <h3>Despedida / Closing</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="photo-section photo-3" data-photo-label="Foto final de Brenda y Christian">
+            <img src="foto3.jpg" class="photo-last" alt="Brenda y Christian" loading="lazy">
+            <div class="photo-placeholder">
+                <span>Brenda & Christian</span>
+                <small>Foto final</small>
+            </div>
+        </section>
+
+        <section class="paper-block final-block fade-in">
+            <img src="papel-arriba.png" class="paper-img" alt="">
+            <div class="paper-content">
+                <div class="section-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <p class="section-kicker">Detalles del evento / Event details</p>
+                <h2 class="section-title">Código de Vestimenta</h2>
+                <h3 class="dresscode-style">Beach Elegant</h3>
+                <p class="dresscode-text">
+                    Colores vivos, azules y verdes son bienvenidos. Favor de evitar blanco, marfil, beige claro o tonos semejantes.
+                    <span class="bilingual-line">Bright colors, blues and greens are welcome. Please avoid white, ivory, light beige or similar shades.</span>
+                </p>
+
+                <div class="palette-section">
+                    <p class="palette-title">Paleta sugerida / Suggested palette</p>
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <div class="color-circle celeste"></div>
+                            <span>Celeste</span>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-circle coral"></div>
+                            <span>Magenta Claro</span>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-circle emerald"></div>
+                            <span>Verde Vivo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gift-section">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h2 class="section-title">Mesa de Regalos</h2>
+                    <p class="gift-text">
+                        Nuestro mejor regalo es contar con tu presencia. Si deseas tener un detalle con nosotros, tendremos la dinámica de <strong>lluvia de sobres</strong> el día del evento, o bien, puedes realizar una transferencia bancaria.
+                        <span class="bilingual-line">Your presence is our greatest gift. If you would like to give a gift, we will have a cash envelope box at the event or a bank transfer option.</span>
+                    </p>
+                    <div class="gift-buttons">
+                        <button type="button" id="openBankModalBtn" class="secondary-btn">
+                            <i class="fa-solid fa-building-columns"></i>
+                            Cuenta bancaria
+                        </button>
+                    </div>
+                </div>
+
+                <div class="rsvp-section">
+                    <h2 class="section-title">Confirmación / RSVP</h2>
+                    <p class="rsvp-text">
+                        Favor de confirmar tu asistencia antes del 5 de agosto de 2026.
+                        <span class="bilingual-line">Please confirm your attendance by August 5, 2026.</span>
+                    </p>
+                    <a href="#" id="rsvpBtn" class="rsvp-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        Confirmar asistencia
+                    </a>
+                    <div class="gift-buttons">
+                        <a href="mailto:brenda.mg14@hotmail.com?subject=Confirmaci%C3%B3n%20de%20asistencia%20-%20Boda%20Brenda%20%26%20Christian" class="secondary-btn mail-btn">
+                            <i class="fa-solid fa-envelope"></i>
+                            Confirmar por correo
+                        </a>
+                    </div>
+                    <h1 class="final-text">Brenda & Christian</h1>
+                </div>
+            </div>
+        </section>
+
+        <footer class="brand-section">
+            <div class="brand-divider"></div>
+            <img src="logo.png" alt="Logo Atelier Digital" class="brand-logo">
+            <p class="brand-created">Invitación creada por</p>
+            <h3 class="brand-name">ATELIER DIGITAL</h3>
+            <p class="brand-text">
+                ¿Te gustó esta invitación? Podemos personalizar una con tus fotos, colores, música, ubicación y confirmación por WhatsApp.
+            </p>
+            <div class="brand-social">
+                <a href="https://www.instagram.com/atelier.digitalmx?igsh=M2k4cjhkeDNyZDQ3" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Atelier Digital">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/share/1HRgm8RcM1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Atelier Digital">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+            </div>
+        </footer>
+
+        <div id="bankModal" class="modal-overlay" aria-hidden="true">
+            <div class="modal-content">
+                <button id="closeBankModalBtn" class="modal-close" aria-label="Cerrar ventana">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="section-icon" style="margin: 0 auto 15px;">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <h3 class="modal-title">Datos Bancarios</h3>
+                <p class="modal-text">
+                    Con mucho cariño, agradecemos profundamente tu detalle para ayudarnos a construir nuestro futuro juntos.
+                </p>
+                <div class="bank-details">
+                    <p><strong>Titular:</strong> Brenda Guevara</p>
+                    <p><strong>CLABE:</strong> 014691260160038982</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <button id="playBtn" class="music-btn-float" type="button" aria-label="Reproducir o pausar música">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
